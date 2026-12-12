@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101114" />
+    <title>HUDDROP — Free Fire HUD codes</title>
+    <meta
+      name="description"
+      content="Find, copy, and share Free Fire HUD layouts made for the way you play."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="HUDDROP home">
+          <span class="brand-mark" aria-hidden="true">H<span>D</span></span>
+          <span>HUD<span class="brand-accent">DROP</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="nav-link active" href="#library">Browse HUDs</a>
+          <a class="nav-link" href="#how-it-works">How it works</a>
+        </nav>
+        <button class="button button-outline share-nav" type="button" data-open-modal>
+          <span aria-hidden="true">＋</span> Share a HUD
+        </button>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-content">
+            <div class="eyebrow"><span class="live-dot"></span> THE COMMUNITY HUD LIBRARY</div>
+            <h1>YOUR HUD.<br /><span>YOUR RULES.</span></h1>
+            <p class="hero-copy">
+              Find a layout that fits your playstyle. Copy the code, drop it in-game, and get back
+              to the action.
+            </p>
+            <a class="button button-primary hero-cta" href="#library">
+              Explore HUDs <span aria-hidden="true">↘</span>
+            </a>
+            <div class="hero-stats" aria-label="Library statistics">
+              <div><strong id="hud-count">06</strong><span>COMMUNITY HUDS</span></div>
+              <i aria-hidden="true"></i>
+              <div><strong>100%</strong><span>FREE TO USE</span></div>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-glow"></div>
+            <div class="crosshair crosshair-one">＋</div>
+            <div class="crosshair crosshair-two">＋</div>
+            <div class="art-label">CONTROL<br />THE CHAOS</div>
+            <div class="phone">
+              <div class="phone-screen">
+                <div class="screen-top"><span>12:48</span><span>● ● ▰</span></div>
+                <div class="screen-map"><span class="map-pin">◆</span><span class="map-ring"></span></div>
+                <span class="hud-button fire-button">FIRE</span>
+                <span class="hud-button aim-button">◎</span>
+                <span class="hud-button jump-button">↗</span>
+                <span class="hud-button move-button">✣</span>
+                <span class="screen-bars">HP　━━━━━━<br />EP　━━━━</span>
+                <span class="screen-label">CUSTOM HUD · 04</span>
+              </div>
+            </div>
+            <div class="art-coordinate">FF / 01 — DROP ZONE</div>
+          </div>
+          <div class="hero-bottom-line"></div>
+        </section>
+
+        <section class="library section-wrap" id="library">
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow section-eyebrow">PICK YOUR ADVANTAGE</div>
+              <h2>THE HUD <span>DROP</span></h2>
+            </div>
+            <p class="section-note">Tested by players.<br />Shared with the squad.</p>
+          </div>
+          <div class="toolbar">
+            <label class="search-box">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <span class="sr-only">Search HUDs</span>
+              <input id="search-input" type="search" placeholder="Search HUDs, players, or codes..." />
+              <kbd>/</kbd>
+            </label>
+            <div class="filter-group" role="group" aria-label="Filter by playstyle">
+              <button class="filter-chip selected" type="button" data-filter="All">All HUDs <span>06</span></button>
+              <button class="filter-chip" type="button" data-filter="Rush">Rush</button>
+              <button class="filter-chip" type="button" data-filter="Sniper">Sniper</button>
+              <button class="filter-chip" type="button" data-filter="Balanced">Balanced</button>
+            </div>
+            <label class="sort-control">
+              <span class="sr-only">Sort HUDs</span>
+              <select id="sort-select">
+                <option value="popular">Most popular</option>
+                <option value="newest">Recently added</option>
+                <option value="name">Name A–Z</option>
+              </select>
+            </label>
+          </div>
+          <div class="results-line">
+            <span id="results-label">SHOWING <strong>06</strong> HUDS</span>
+            <span class="results-hint">SELECT A CODE TO COPY IT</span>
+          </div>
+          <div class="hud-grid" id="hud-grid" aria-live="polite"></div>
+          <div class="empty-state" id="empty-state" hidden>
+            <span aria-hidden="true">⌕</span>
+            <h3>No HUDs found</h3>
+            <p>Try a different search or playstyle filter.</p>
+            <button type="button" class="text-button" id="reset-filters">Reset filters</button>
+          </div>
+        </section>
+
+        <section class="how-section" id="how-it-works">
+          <div class="section-wrap how-inner">
+            <div>
+              <div class="eyebrow section-eyebrow">THREE STEPS. ZERO FUSS.</div>
+              <h2>DROP IN.<br /><span>LOCK IN.</span></h2>
+            </div>
+            <div class="steps">
+              <article class="step"><span>01</span><div><h3>Find your fit</h3><p>Browse layouts by playstyle and find the one that feels right.</p></div></article>
+              <article class="step"><span>02</span><div><h3>Copy the code</h3><p>Tap the HUD code to copy it straight to your clipboard.</p></div></article>
+              <article class="step"><span>03</span><div><h3>Import &amp; play</h3><p>Paste it into your in-game HUD settings and make it yours.</p></div></article>
+            </div>
+            <div class="how-watermark" aria-hidden="true">HD</div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer section-wrap">
+        <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">H<span>D</span></span><span>HUD<span class="brand-accent">DROP</span></span></a>
+        <p>Made by players, for players. Not affiliated with Garena.</p>
+        <span class="footer-version">COMMUNITY PROJECT · 2025</span>
+      </footer>
+    </div>
+
+    <dialog class="share-dialog" id="share-dialog" aria-labelledby="dialog-title">
+      <form id="share-form">
+        <div class="dialog-heading">
+          <div><div class="eyebrow section-eyebrow">ADD TO THE DROP</div><h2 id="dialog-title">SHARE YOUR HUD</h2></div>
+          <button type="button" class="close-button" data-close-modal aria-label="Close dialog">×</button>
+        </div>
+        <p class="dialog-copy">Got a layout that works? Add it to the community library.</p>
+        <label class="form-field">HUD name<input name="name" maxlength="32" required placeholder="e.g. One Tap Rush" /></label>
+        <div class="form-row">
+          <label class="form-field">Your name<input name="player" maxlength="24" required placeholder="Player name" /></label>
+          <label class="form-field">Playstyle<select name="style" required><option value="Rush">Rush</option><option value="Sniper">Sniper</option><option value="Balanced">Balanced</option></select></label>
+        </div>
+        <label class="form-field">HUD code<input name="code" maxlength="40" required pattern="#?[A-Za-z0-9-]{6,39}" placeholder="e.g. #FFHUDX8v2Kp9Q" /><small>Use 6–40 letters, numbers, or hyphens (an optional # is okay).</small></label>
+        <button class="button button-primary submit-button" type="submit">Add to the library <span aria-hidden="true">↗</span></button>
+        <p class="form-note">Your HUD is saved in this browser only.</p>
+      </form>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
